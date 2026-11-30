@@ -1,0 +1,16 @@
+ilk = int(input("ilk sayıyı giriniz: "))
+ikinci = int(input("ikinci sayıyı giriniz: "))
+işlem = input("İşlemi giriniz: (Toplam: + ,Çıkarma: - ,Çarpma: * ,Bölme: / ) ")
+
+if işlem == "+":
+    sonuç = ilk + ikinci
+    print(f"Toplama işleminin sonucu: {sonuç}")
+elif işlem == "-":
+    sonuç = ilk - ikinci
+    print(f"Çıkarma işleminin sonucu: {sonuç}")
+elif işlem == "*":
+    sonuç = ilk * ikinci
+    print(f"Çarpma işleminin sonucu: {sonuç}")
+elif işlem == "/":
+    sonuç = ilk / ikinci
+    print(f"Bölme işleminin sonucu: {sonuç}")
